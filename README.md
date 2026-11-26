@@ -28,7 +28,7 @@ Oikonomia (OIK-DFIS-V1) establishes a two-tier bare-metal monetary settlement su
 - **AUDIT_MANIFEST.json**: SHA-256 checksums across every published file for tamper-evident verification.
 
 ## 4. Intellectual Property Notice
-The C++ userspace verification harness and published telemetry datasets are provided for academic peer review, regulatory evaluation, and institutional technical due diligence. The underlying FPGA bitstream (agfi-037dec8eb7fe5504d), RTL/Verilog state machines, and Oikonomia deterministic hardware primitives remain the exclusive intellectual property of Oikonomia (contact@oikonomia-platform.com).
+The C++ userspace verification harness and published telemetry datasets are provided for independent technical due diligence, regulatory evaluation, and institutional technical due diligence. The underlying FPGA bitstream (agfi-037dec8eb7fe5504d), RTL/Verilog state machines, and Oikonomia deterministic hardware primitives remain the exclusive intellectual property of Oikonomia (contact@oikonomia-platform.com).
 
 ## 5. Zero-Integration 72-Hour GENIUS Act & SR 26-2 Qualification Sprint
 Permitted payment stablecoin issuers and banking organizations do not need to provision AWS F2 instances, configure PCIe BAR0 drivers, or share a 12-digit AWS Account ID. Oikonomia runs custom pre-settlement and atomic rollback qualification audits inside our air-gapped hardware vault:

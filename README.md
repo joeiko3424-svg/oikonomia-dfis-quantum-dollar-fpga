@@ -29,3 +29,10 @@ Oikonomia (OIK-DFIS-V1) establishes a two-tier bare-metal monetary settlement su
 
 ## 4. Intellectual Property Notice
 The C++ userspace verification harness and published telemetry datasets are provided for academic peer review, regulatory evaluation, and institutional technical due diligence. The underlying FPGA bitstream (agfi-037dec8eb7fe5504d), RTL/Verilog state machines, and Oikonomia deterministic hardware primitives remain the exclusive intellectual property of Oikonomia (contact@oikonomia-platform.com).
+
+## 5. Zero-Integration 72-Hour GENIUS Act & SR 26-2 Qualification Sprint
+Permitted payment stablecoin issuers and banking organizations do not need to provision AWS F2 instances, configure PCIe BAR0 drivers, or share a 12-digit AWS Account ID. Oikonomia runs custom pre-settlement and atomic rollback qualification audits inside our air-gapped hardware vault:
+
+1. **Submit Anonymized Ledger / Mint-Burn Traces:** Email a JSON/CSV batch of up to 250,000 simulated mint, burn, and transfer instructions (interleaved with 1:1 Treasury reserve breaches, `<5.00%` demand-liquidity drops, OFAC/AML hits, and replay attacks) to `contact@oikonomia-platform.com`.
+2. **Private Vault Execution:** Direct userspace C++17 PCIe BAR0 MMIO validation (`dfis_quantum_dollar_audit.cpp`) executes inside Oikonomia's single-tenant, zero-egress AWS F2 enclave.
+3. **Cryptographically Signed Supervisory Dossier:** Receive the complete `SHA-256` signed hardware audit log, nanosecond cycle-counter distribution, `Form PS-02` reserve/liquidity attestation summary, and 0-bit drift `SR 26-2` causal rollback proof within 72 hours (`$7,500–$12,000` flat sprint via AWS Marketplace Private Offer or invoice).
